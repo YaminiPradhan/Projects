@@ -1,0 +1,196 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+.logo{
+    height: 100px;
+    width: 100px;
+
+}
+
+
+.nav-ul{
+      display: flex;
+    flex-direction: row;
+    list-style: none;
+/*  
+   border: 1px solid red; */
+   justify-content: space-around;
+   width: 80%;
+}
+
+.profile{
+    border: 1px solid red;
+
+}
+.d1{
+    display: flex;
+    flex-direction: row;
+}
+
+.block1{
+   /* border: 1px solid red; */
+   text-align: center;
+   
+   
+}
+.login-img{
+    width:250px;
+}
+.login-block{
+     animation-name: anime;
+    animation-duration: 3s;
+    /* border: 1px solid darkblue; */
+    width: 50%;
+    position: relative;
+    left: 230px;
+   
+}
+
+
+@keyframes  anime {
+    from{
+      transform: translateX(350px);
+      transition-timing-function: ease-in-out;
+
+    }
+    to{
+
+        position: relative;
+    left: 230px;
+
+    }
+    
+}
+
+.block2{
+
+    /* border: 1px solid red; */
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 20px;
+}
+.heading{
+    text-transform: uppercase;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    text-decoration:underline;
+}
+
+.About_us{
+    display: flex;
+  
+    flex-direction: row;
+}
+.services{
+    display: flex;
+    flex-direction: row;
+  
+    /* border: 1px solid darkcyan; */
+    /* background-color: darkcyan; */
+}
+.Services_section{
+    
+    width: 80%;
+    /* background-color: antiquewhite; */
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    /* border: 1px solid black; */
+    padding: 15px;
+ 
+   
+   
+}
+.services-card{
+    padding: 10px;
+    margin-top: 10px;
+    margin-right: 10px;
+    border: 1px solid lightgrey;
+    height: 50;
+    width: 40%;
+   
+}
+.Services_section2{
+    /* border: 1px solid green; */
+    padding: 5px;
+    height: 50%;
+     margin-top: 100px;
+   
+}
+.Services_heading:hover{
+    text-decoration: underline;
+}
+.Services_section3{
+    /* border: 1px solid rgb(176, 117, 34); */
+    margin-top: 150px;
+    margin-left: 25px;
+}
+.Achievements_section{
+    /* border: 1px solid green; */
+  
+    padding: 5px;
+}
+.Achievements_heading{
+    /* border: 1px solid red; */
+    padding: 5px ;
+}
+ .Services_section4{
+    /* border: 1px solid red; */
+  width: 100%;
+
+    position: relative;
+     top: 110px;
+     left: 150px;
+    text-align: center; 
+    
+   
+
+   
+}
+.section4_ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    font-size: 20px;
+    list-style: none;
+    padding: 5px;
+    
+} 
+.career_section{
+    display: flex;
+    /* border: 1px solid red; */
+    margin-top: 35px;
+}
+.team_img{
+    width: 50%;
+}
+.career_sec_img{
+    width: 40%;
+}
+.career_section2{
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+
+}
+.career_section3{
+    /* border: 1px solid darkgoldenrod; */
+    width: 50%;
+  
+    
+    
+}
